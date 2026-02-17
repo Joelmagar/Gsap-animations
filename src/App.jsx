@@ -1,14 +1,9 @@
-import React from "react";
-import PositionParameter from "./gsap-components/PositionParameter";
-import KeyFramers from "./gsap-components/KeyFramers";
-import Stroke from "./gsap-components/Stroke";
-
 export default function App() {
   return (
-    <div className="relative">
-      <Stroke />
-      {/* <KeyFramers />
-      <PositionParameter /> */}
+    <div className="relative text-center">
+      <h1 className="text-9xl   text-secondary font-bold">
+        Welcome to Gsap-animations
+      </h1>
     </div>
   );
 }
