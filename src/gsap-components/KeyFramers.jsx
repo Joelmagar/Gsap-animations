@@ -4,7 +4,6 @@ import { useGSAP } from "@gsap/react";
 
 export default function KeyFramers() {
   const containerRef = useRef();
-  const timeline = gsap.timeline();
   useGSAP(() => {
     // gsap.to(".item1", {
     //   keyframes: [
