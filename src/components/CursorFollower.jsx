@@ -62,12 +62,12 @@ export default function CursorFollower() {
     <>
       <div
         ref={followerRef}
-        className="fixed h-10 w-10 rounded-full border-2   border-primary  pointer-events-none"
+        className="fixed h-10 w-10 rounded-full border-2  shadow-primary/30 shadow-[0px_0px_15px_5px] z-50  border-primary  pointer-events-none"
       ></div>
       {/* <div className="  h-10 w-10 flex justify-center items-center rounded-full    translate   "></div> */}
       <div
         ref={mouseDotRef}
-        className="bg-primary fixed pointer-events-none h-2 w-2 rounded-full  "
+        className="bg-primary fixed pointer-events-none h-2 w-2 z-50 rounded-full  "
       ></div>
     </>
   );
